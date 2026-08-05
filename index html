@@ -1,0 +1,22 @@
+Copy and paste this<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f0f8ff;
+      padding: 40px;
+    }
+    h1 { color: #2c3e50; }
+    p { color: #555; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Hello from my phone! 👋</h1>
+  <p>This website was created entirely on my phone using GitHub.</p>
+  <p>You can edit this text and the style above.</p>
+</body>
+</html>
